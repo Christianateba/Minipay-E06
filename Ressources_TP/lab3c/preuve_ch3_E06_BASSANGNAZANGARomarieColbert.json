@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "chapitre": 3,
+  "equipe": "E06",
+  "membre": "BASSANG'NA ZANGA Romarie Colbert",
+  "date_utc": "2026-12-14T13:14:49+00:00",
+  "parametres": {
+    "timeout_s": 1,
+    "delai_serveur_s": 2,
+    "montant": 1000
+  },
+  "parametres_chapitre": {
+    "echecs_avant_succes": 3,
+    "seuil_disjoncteur": 2,
+    "messages": 3
+  },
+  "mesures": {
+    "duree_consommation_s": 6.42,
+    "latence_publication_ms_moy": 1.661
+  },
+  "resultats": {
+    "redistribution_ok": true,
+    "idempotence_consommateur_ok": true,
+    "doublon_sans_idempotence_ok": true,
+    "reessais_ok": true,
+    "reessais_abandon_ok": true,
+    "disjoncteur_ouvre_ok": true,
+    "disjoncteur_rapide_ok": true,
+    "disjoncteur_reprise_ok": true
+  },
+  "git": {
+    "commits": "7",
+    "auteur": "romaricbassangna"
+  },
+  "environnement": {
+    "python": "3.14.2",
+    "systeme": "Linux",
+    "hote": "fe7acd422d"
+  },
+  "empreinte": "cbf39263ae4a025f5d16c5d7da054220bd24bcbce7544e0fdde5151a737f64d7"
+}
